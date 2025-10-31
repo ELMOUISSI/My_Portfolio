@@ -1,0 +1,110 @@
+:root {
+  --accent: #0d6efd;
+  --bg: #ffffff;
+  --text: #212529;
+  --bg-light: #f8f9fa;
+  --card-bg: rgba(255,255,255,0.8);
+  --navbar-bg: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* 🌙 Mode sombre */
+.dark-mode {
+  --accent: #0d99ff;
+  --bg: #121212;
+  --text: #f1f1f1;
+  --bg-light: #1e1e1e;
+  --card-bg: rgba(40,40,40,0.8);
+  --navbar-bg: #1b1b1b;
+  --shadow: rgba(255, 255, 255, 0.1);
+}
+
+/* === GLOBAL === */
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  scroll-behavior: smooth;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--accent);
+  opacity: 0.8;
+}
+
+/* === NAVBAR === */
+.navbar {
+  background-color: var(--navbar-bg) !important;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+.nav-link {
+  color: var(--text) !important;
+}
+.nav-link:hover {
+  color: var(--accent) !important;
+}
+
+/* === HERO === */
+.hero {
+  background: linear-gradient(180deg, rgba(13,110,253,0.08), transparent);
+  padding: 8rem 0 6rem;
+}
+
+/* === COMPÉTENCES === */
+.skill-bar {
+  background: #e9ecef;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 10px;
+  margin-bottom: 1rem;
+}
+.skill-bar span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--accent), #6c63ff);
+  border-radius: 10px;
+  transition: width 1.2s ease;
+}
+
+/* === CARTES === */
+.card {
+  background: var(--card-bg);
+  color: var(--text);
+  box-shadow: 0 2px 8px var(--shadow);
+  border: none;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* === FOOTER === */
+footer {
+  background-color: var(--bg-light);
+  transition: background 0.3s, color 0.3s;
+}
+
+/* === BOUTONS === */
+.btn-primary {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+.btn-outline-secondary {
+  border-color: var(--text);
+  color: var(--text);
+}
+.btn-outline-secondary:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* === TRANSITION DU THÈME === */
+#theme-toggle {
+  transition: transform 0.3s ease;
+}
+#theme-toggle.rotate {
+  transform: rotate(180deg);
+}
